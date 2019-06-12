@@ -3,8 +3,8 @@ Large-Scale Mixed-Integer Programming](https://ecal.berkeley.edu/pubs/CDC18_Dual
 
 Supporting to HMIP:
 * 
-<script async defer src="https://buttons.github.io/buttons.js"></script>
-* Citing the paper: 
+<!-- Place this tag where you want the button to render. -->
+<a class="github-button" href="https://github.com/mathildebadoual/hmip" data-show-count="true" aria-label="Star mathildebadoual/hmip on GitHub">Star</a>* Citing the paper: 
 ```
 @article{hmip,
 	author = {Bertrand Travacca, Scott Moura},
